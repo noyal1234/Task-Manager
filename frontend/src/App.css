@@ -1,0 +1,174 @@
+/* Full page layout with background image */
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  background-image: url('/src/assets/background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* The main task content area */
+.task-box {
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  width: 100%;
+  max-width: 700px;
+  height: 70vh; /* fixed height to enable scroll */
+  overflow-y: auto; /* vertical scroll */
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  color: white;
+  scroll-behavior: smooth;
+}
+
+.task-box::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+
+/* Title and subtitle */
+.task-subtitle {
+  text-align: center;
+  color: #c084fc;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.task-title {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 800;
+  color: #ddd6fe;
+  margin-bottom: 40px;
+}
+
+/* Task card layout */
+.task-wrapper {
+  margin-bottom: 24px;
+}
+
+.task-label {
+  font-size: 16px;
+  font-weight: 500;
+  color: white;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.task-card {
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px);
+  padding: 20px 24px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+.task-left {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.task-title-text {
+  font-size: 18px;
+  font-weight: 200;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.task-meta-row {
+  display: flex;
+  gap: 30px;
+  font-size: 18px;
+  color: #e5e7eb;
+  align-items: center;
+  min-width: 150px;
+  justify-content: flex-start;
+}
+
+.meta-item {
+  white-space: nowrap;
+}
+
+.task-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Input box styles */
+.task-input {
+  background: transparent;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  border: none;
+  outline: none;
+  margin-bottom: 6px;
+  width: 100%;
+}
+
+.task-card.completed {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+
+/* Checkbox icon button */
+.checkbox-btn {
+  background: none;
+  border: none;
+  margin-left: 12px;
+  cursor: pointer;
+}
+
+.checkbox-icon {
+  color: white;
+}
+
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.form-input {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: black;
+}
+
+.form-submit-btn {
+  padding: 10px;
+  background-color: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.form-submit-btn:hover {
+  background-color: #6d28d9;
+}
+
+
+
